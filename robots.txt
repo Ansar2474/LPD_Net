@@ -1,4 +1,4 @@
-# LPD Net: everyone may read the whole site.
+# FASTNET: everyone may read the whole site.
 User-agent: *
 Allow: /
 
@@ -15,4 +15,4 @@ User-agent: Google-Extended
 User-agent: Applebot-Extended
 Allow: /
 
-Sitemap: https://ansar2474.github.io/sitemap.xml
+Sitemap: https://www.fastcablenetwork.com/sitemap.xml

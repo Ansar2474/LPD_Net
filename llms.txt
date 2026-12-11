@@ -1,28 +1,30 @@
-# LPD Net
+# FASTNET
 
-> LPD Net is an internet service provider in Chiniot, Punjab, Pakistan. It installs fiber optic internet for homes, shops and offices, with packages from 5 to 50 Mbps starting at Rs. 1,000 a month.
+> FASTNET (also written Fast Net) is an internet service provider in Chiniot, Punjab, Pakistan. It installs fiber optic internet for homes, offices and businesses, with packages from 4 to 35 Mbps starting at Rs. 1,200 a month.
 
 ## Key facts
 
 - Service area: Chiniot, Punjab, Pakistan
-- Monthly packages: 5 Mbps Rs. 1,000 (about 1–2 devices); 8 Mbps Rs. 1,400 (about 3–4 devices); 12 Mbps Rs. 1,900 (about 5–6 devices); 20 Mbps Rs. 2,600 (about 7–10 devices); 30 Mbps Rs. 3,600 (about 11–16 devices); 50 Mbps Rs. 5,200 (about 17+ devices)
-- One-time connection fee: Rs. 3,500. No hidden charges.
+- Monthly packages: 4 Mbps Plus Rs. 1,200 (about 1–2 devices); 6 Mbps Plus Rs. 1,500 (about 3–4 devices); 9 Mbps Plus Rs. 2,000 (about 5–6 devices); 12 Mbps Plus Rs. 2,500 (about 7–9 devices); 18 Mbps Plus Rs. 3,500 (about 10–14 devices); 25 Mbps Plus Rs. 4,500 (about 15–20 devices); 35 Mbps Plus Rs. 6,500 (about 20+ devices)
+- One-time connection fee: Rs. 5,000 for new connections. It covers fiber optic cable, a router and all required devices, every item needed for installation, and the first month of 6 Mbps Plus. No hidden charges, no taxes.
+- Switching from another provider: installation and the first month of 6 Mbps are free. Customers use their existing router and devices, or buy new ones from FASTNET or anywhere else.
+- First month above 6 Mbps: half of that package's monthly price (for example 9 Mbps Plus costs Rs. 1,000 in the first month).
 - Installation: within 24 hours of applying
-- Ways to pay: Mobile wallet, Bank transfer, Raast, Cash
+- Ways to pay: JazzCash and Raast (Till ID 984612909, dial *786*10#) and Bank Alfalah QR (account title FAST NET CHINIOT)
 - Support hours: 24/7
-- Phone: 03XX-XXXXXXX
-- WhatsApp: 03XX-XXXXXXX
-- Email: info@example.com
-- Office: Office address, Chiniot
+- Support line for calls and complaints: 0300-0341039
+- WhatsApp for billing, payment and new connections: 0339-0341039
+- Email: fastnet1039@gmail.com
+- Office: SGR Road, City Trade Center, Chiniot
 - Prices last updated: December 2026
 
 ## Pages
 
-- [Home](https://ansar2474.github.io/): Fast, stable fiber optic internet in Chiniot for homes, shops and offices. Packages from 5 to 50 Mbps starting at Rs. 1,000. Apply online. 24/7 support.
-- [Pricing](https://ansar2474.github.io/pricing/): LPD Net internet packages in Chiniot: 6 monthly plans from Rs. 1,000 to Rs. 5,200, one connection fee of Rs. 3,500. No hidden charges.
-- [Coverage](https://ansar2474.github.io/coverage/): Find out if LPD Net fiber optic internet reaches your street in Chiniot. Send your area and we confirm on WhatsApp.
-- [About](https://ansar2474.github.io/about/): LPD Net is an internet service provider in Chiniot, Punjab. We install fiber optic internet for homes, shops and offices. Meet the team and see the facts.
-- [Insights](https://ansar2474.github.io/insights/): Plain answers about internet speed, Mbps, devices, fiber optic cable and WiFi. Estimate the speed you need and match it to a LPD Net package.
-- [Contact](https://ansar2474.github.io/contact/): Call 03XX-XXXXXXX, message 03XX-XXXXXXX on WhatsApp or visit Office address, Chiniot. Get a new connection, report a fault or ask about your bill.
-- [Privacy policy](https://ansar2474.github.io/privacy/): What LPD Net collects when you apply for or use an internet connection in Chiniot, how we use it and how to ask us to correct or delete it.
-- [Terms and conditions](https://ansar2474.github.io/terms/): The terms for LPD Net internet connections in Chiniot: packages, connection fee, payments, support and fair use.
+- [Home](https://www.fastcablenetwork.com/): Fast, stable fiber optic internet in Chiniot for homes, offices and businesses. Packages from 4 to 35 Mbps starting at Rs. 1,200. Apply online. 24/7 support.
+- [Pricing](https://www.fastcablenetwork.com/pricing/): FASTNET internet packages in Chiniot: 7 monthly plans from Rs. 1,200 to Rs. 6,500, one connection fee of Rs. 5,000. No hidden charges, no taxes.
+- [Coverage](https://www.fastcablenetwork.com/coverage/): Find out if FASTNET fiber optic internet reaches your street in Chiniot. Send your area and we confirm on WhatsApp.
+- [About](https://www.fastcablenetwork.com/about/): FASTNET is an internet service provider in Chiniot, Punjab, built around a better connection for a brighter future. See our promise, packages, prices and quick facts.
+- [Insights](https://www.fastcablenetwork.com/insights/): Plain answers about internet speed, Mbps, devices, fiber optic cable and WiFi. Estimate the speed you need and match it to a FASTNET package.
+- [Contact](https://www.fastcablenetwork.com/contact/): Call 0300-0341039, message 0339-0341039 on WhatsApp or visit SGR Road, City Trade Center, Chiniot. Get a new connection, report a fault or ask about your bill.
+- [Privacy policy](https://www.fastcablenetwork.com/privacy/): What FASTNET collects when you apply for or use an internet connection in Chiniot, how we use it and how to ask us to correct or delete it.
+- [Terms and conditions](https://www.fastcablenetwork.com/terms/): The terms for FASTNET internet connections in Chiniot: packages, connection fee, payments, support and fair use.
